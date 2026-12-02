@@ -6,7 +6,7 @@ name: xhs-keywords
 description: "小红shu关键词数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
-display_name: "小红shu关键词数据｜关键词搜索·搜索参数·命中结果·命中字段"
+display_name: "小红shu关键词数据｜关键词搜索·参数·命中结果·命中字段"
 display_name_en: "Xiaohongshu Keywords"
 description_zh: "小红shu关键词数据只读技能：按关键词搜索返回公开笔记标题、发布时间、点赞、评论、收藏与 user.user_id、user.nickname、user.red_id 等字段；笔记详情与评论返回发布者/评论者 user 对象；博主作品按主页链接或 24/29 位 user_id 取回 user.fans 与笔记列表。输出结构化 JSON，用于爆款选题、竞品监控、KOL 筛选、评论舆情，按需取回、不登录不发布。按量 Token 单次最多 10000 条；包月 Token 搜索≤40、作品≤30、评论≤20，超限返回 PLAN_LIMIT，禁止同参重试；详情无条数限制。仅公开数据，限个人/团队内部分析。"
 description_en: "Read-only Xiaohongshu keyword data skill. Search public notes by keyword with titles, timestamps, likes, comments, collects and user fields (user_id, nickname, red_id); note details and comments return publisher/commenter user objects; creator posts by profile URL or 24/29-digit user_id return user.fans and note lists. Structured JSON for trending topics, competitor monitoring, KOL screening and comment sentiment. Fetch on demand, no login, no posting. Pay-per-use cap 10000 rows/request; monthly plan caps search 40, posts 30, comments 20 - over-limit returns PLAN_LIMIT with no same-param retry; details uncapped. Public data only, for internal analysis."
